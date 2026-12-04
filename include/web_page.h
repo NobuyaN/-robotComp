@@ -15,7 +15,15 @@ border:2px solid #4b6579;position:relative;touch-action:none;user-select:none;cu
 #pad:before{width:1px;height:100%;left:50%}#pad:after{height:1px;width:100%;top:50%}
 #knob{position:absolute;width:28%;height:28%;left:36%;top:36%;border-radius:50%;background:#54d2b0;
 box-shadow:0 4px 18px #0006;z-index:1;pointer-events:none}label{display:block;margin:20px 0}
-input{width:100%;margin-top:16px;accent-color:#54d2b0}button{width:100%;padding:17px;border:0;
+#speed{display:block;width:100%;height:56px;margin:12px 0 0;padding:0;appearance:none;
+-webkit-appearance:none;background:transparent;cursor:pointer;touch-action:pan-y;accent-color:#54d2b0}
+#speed::-webkit-slider-runnable-track{height:14px;border-radius:7px;background:#4b6579}
+#speed::-moz-range-track{height:14px;border-radius:7px;background:#4b6579}
+#speed::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:44px;height:44px;
+margin-top:-15px;border:3px solid #edf6fc;border-radius:50%;background:#54d2b0}
+#speed::-moz-range-thumb{box-sizing:border-box;width:44px;height:44px;border:3px solid #edf6fc;
+border-radius:50%;background:#54d2b0}
+button{width:100%;padding:17px;border:0;
 border-radius:12px;background:#f16868;color:#171a20;font:700 18px system-ui;cursor:pointer}
 output{font-variant-numeric:tabular-nums}small{color:#b9c9d7}#pad[aria-disabled="true"]{opacity:.45}
 </style></head><body><main>

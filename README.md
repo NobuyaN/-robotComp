@@ -199,7 +199,8 @@ changing software. Low duty cycles may not overcome a motor's starting friction.
 
 The page sends signed integer **`X,Y` in [-1000,1000]** every **50 ms**, including
 neutral heartbeats. Positive Y is forward; positive X is right. The speed slider
-scales the transmitted vector. Mixing uses `left = Y + X`, `right = Y - X`, with
+scales the transmitted vector. The speed slider has a 44 px thumb and a 56 px
+tall touch area. Mixing uses `left = Y + X`, `right = Y - X`, with
 joint normalization to the PWM range [-255,255] and a small central deadband.
 PWM is 5 kHz, 8 bit on the direction inputs. For positive wheel power, IN1 gets
 PWM and IN2 stays LOW; for negative power, IN2 gets PWM and IN1 stays LOW.

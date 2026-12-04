@@ -52,6 +52,8 @@ down(); assert.match(last(), /^0,49\d$/); // Up, at default half speed.
 down(2); pad.events.pointerup({pointerId: 2}); // Other pointers cannot stop/control this gesture.
 assert.notEqual(last(), '0,0');
 pad.events.pointerup({pointerId: 1}); assert.equal(last(), '0,0');
+ids.speed.value = '100'; down(); heartbeat(); assert.match(last(), /^0,99\d$/);
+pad.events.pointerup({pointerId: 1}); ids.speed.value = '50';
 for (const event of ['pointercancel', 'lostpointercapture']) {
   down(); pad.events[event]({pointerId: 1}); assert.equal(last(), '0,0');
 }
