@@ -10,7 +10,9 @@ const char WEB_PAGE[] PROGMEM = R"HTML(<!doctype html>
 min-height:100svh;display:grid;place-items:center;padding:24px}main{width:min(100%,480px);text-align:center}
 h1{margin:0 0 8px;font-size:2rem}p{line-height:1.5;color:#b9c9d7}#status{min-height:3em}
 #pad{width:min(78vw,320px);aspect-ratio:1;border-radius:50%;margin:24px auto;background:#1c2d3c;
-border:2px solid #4b6579;position:relative;touch-action:none;user-select:none;cursor:grab;outline-offset:6px}
+border:2px solid #4b6579;position:relative;touch-action:none;cursor:grab;outline-offset:6px}
+#pad,#pad *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;
+-webkit-tap-highlight-color:transparent;-webkit-user-drag:none}
 #pad:before,#pad:after{content:"";position:absolute;background:#4b6579;pointer-events:none}
 #pad:before{width:1px;height:100%;left:50%}#pad:after{height:1px;width:100%;top:50%}
 #knob{position:absolute;width:28%;height:28%;left:36%;top:36%;border-radius:50%;background:#54d2b0;
